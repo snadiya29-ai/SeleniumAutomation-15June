@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="1"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="0.763">
+  <properties />
+  
+  
+            <testcase name="tc02_login_validation" time="0.763" classname="org.wipro.automation.rediffmail.First_Automation" />
+      
+</testsuite>

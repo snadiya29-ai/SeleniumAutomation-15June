@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-13T07:57:26 IST" name="Default suite" finished-at="2026-06-13T07:57:34 IST" duration-ms="7901">
+    <groups>
+    </groups>
+    <test started-at="2026-06-13T07:57:26 IST" name="Default test" finished-at="2026-06-13T07:57:34 IST" duration-ms="7901">
+      <class name="org.wipro.automation.saucedemo.testcases.LoginScenario">
+        <test-method is-config="true" signature="launchbrowser()[pri:0, instance:org.wipro.automation.saucedemo.testcases.LoginScenario@45752059]" started-at="2026-06-13T07:57:26 IST" name="launchbrowser" finished-at="2026-06-13T07:57:33 IST" duration-ms="7420" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchbrowser -->
+        <test-method signature="TC02_Account_Login()[pri:0, instance:org.wipro.automation.saucedemo.testcases.LoginScenario@45752059]" started-at="2026-06-13T07:57:33 IST" name="TC02_Account_Login" finished-at="2026-06-13T07:57:34 IST" duration-ms="429" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC02_Account_Login -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:org.wipro.automation.saucedemo.testcases.LoginScenario@45752059]" started-at="2026-06-13T07:57:34 IST" name="closebrowser" finished-at="2026-06-13T07:57:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+      </class> <!-- org.wipro.automation.saucedemo.testcases.LoginScenario -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

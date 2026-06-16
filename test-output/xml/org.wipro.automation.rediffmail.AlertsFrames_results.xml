@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="2"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="9.617">
+  <properties />
+  
+  
+            <testcase name="handleAlerts" time="4.379" classname="org.wipro.automation.rediffmail.AlertsFrames" />
+                <testcase name="handleFrames" time="5.238" classname="org.wipro.automation.rediffmail.AlertsFrames" />
+      
+</testsuite>
